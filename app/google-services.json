@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1040281433774",
+    "project_id": "j-tech-ai-f8a8e",
+    "storage_bucket": "j-tech-ai-f8a8e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1040281433774:android:5a0ffcae56bc019deedf3f",
+        "android_client_info": {
+          "package_name": "com.jtech.ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1040281433774-8j4m8d7mrio9vk4em9esd96ig86pf28h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.jtech.ai",
+            "certificate_hash": "97352c282152940316e881c151d09a9c861acf8e"
+          }
+        },
+        {
+          "client_id": "1040281433774-90hj68hfpdm6er4sqng20hf3msg46966.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfWkcjMICyEvxmiFWVUQOaoOjrrTjrOec"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1040281433774-90hj68hfpdm6er4sqng20hf3msg46966.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
